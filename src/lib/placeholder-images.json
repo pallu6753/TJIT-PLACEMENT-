@@ -1,0 +1,10 @@
+{
+  "placeholderImages": [
+    {
+      "id": "tjit-building",
+      "description": "The main building of T. John Institute of Technology campus.",
+      "imageUrl": "https://webapi.tjohncollege.com/GalleryImages/0223803265.jpg",
+      "imageHint": "college building"
+    }
+  ]
+}
